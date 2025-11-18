@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Profile - EasyPay{% endblock %}
+
+{% block content %}
+<div class="form-card" style="max-width:600px;margin:28px auto;">
+  <h2>My Profile</h2>
+
+  <div style="margin:12px 0;">
+    <strong>Name:</strong> {{ name }}<br>
+    <strong>Email:</strong> {{ session.get('email') }}<br>
+    <strong>Balance:</strong> ₹{{ balance }}
+  </div>
+
+  <div style="margin-top:18px;">
+    <a href="{{ url_for('dashboard') }}" class="btn secondary" style="margin-right:8px;">Back to dashboard</a>
+  </div>
+
+  <hr style="margin:18px 0;">
+
+  <h3>Account actions</h3>
+  <form action="{{ url_for('delete_account') }}" method="post"
+        onsubmit="return confirm('Delete your account? This action is permanent.');">
+    <button type="submit" class="btn" style="background:#e76f51;color:#fff;border:none;padding:10px 14px;border-radius:8px;">
+      Delete My Account
+    </button>
+    <small style="display:block;margin-top:8px;color:#666;">This will remove your account and all your transactions.</small>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Login - EasyPay{% endblock %}
+
+{% block content %}
+<div class="form-card">
+  <h2>Login</h2>
+  <form method="post">
+    <input name="email" placeholder="Email" type="email" required>
+    <input name="password" placeholder="Password" type="password" required>
+    <button type="submit">Login</button>
+  </form>
+  <p style="margin-top:8px;">New user? <a href="{{ url_for('signup') }}">Create account</a></p>
+</div>
+{% endblock %}

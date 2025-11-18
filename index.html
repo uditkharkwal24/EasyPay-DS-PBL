@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}EasyPay - Home{% endblock %}
+
+{% block content %}
+
+<div class="hero-section">
+
+  <div class="hero-text">
+    <h1>Welcome to EasyPay</h1>
+    <p class="subtitle">A simple, clean and secure way to manage your money.</p>
+
+    <div class="btn-group">
+      <a href="{{ url_for('login') }}" class="btn primary">Login</a>
+      <a href="{{ url_for('signup') }}" class="btn secondary">Sign Up</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="{{ url_for('static', filename='images/transfer.jpg') }}" alt="Transfer" style="max-width:350px;">
+  </div>
+
+</div>
+
+<div class="faq-section">
+  <h2>FAQs</h2>
+  <p><strong>Q:</strong> Is EasyPay secure?</p>
+  <p><strong>A:</strong> Yes. Passwords are hashed and stored safely. Data is local and used only for project purposes.</p>
+</div>
+
+{% endblock %}

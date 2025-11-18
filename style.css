@@ -1,0 +1,86 @@
+/* Clean EasyPay stylesheet for base.html + pages */
+
+/* Basic page */
+:root {
+  --brand:#0070ba;
+  --muted:#6b778d;
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --success:#e7f7ea;
+  --error:#ffe9e9;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:#072244;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Topbar / Header */
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 20px;
+  background:var(--card);
+  box-shadow:0 1px 6px rgba(9,30,66,0.07);
+}
+.brand-link{font-weight:700;color:var(--brand);text-decoration:none;font-size:20px}
+.nav { display:flex; gap:12px; align-items:center; }
+.nav-item{ color:var(--muted); text-decoration:none; padding:6px 10px; border-radius:6px; }
+.nav-item:hover{ background:#f0f6fb; color:var(--brand) }
+
+/* Flash messages */
+.flashes { max-width:1000px; margin:16px auto; padding:0 16px; }
+.flash { padding:10px 14px; border-radius:8px; margin-bottom:10px; font-weight:600; box-shadow:0 1px 3px rgba(9,30,66,0.04); }
+.flash.error { background:var(--error); color:#8b1b1b; border:1px solid #f3c7c7; }
+.flash.success { background:var(--success); color:#13682b; border:1px solid #cfe6d1; }
+.flash.info { background:#eaf4ff; color:#063a66; border:1px solid #cfe7ff; }
+
+/* Main content wrapper */
+.main-content { max-width:1100px; margin:22px auto; padding:0 16px; }
+
+/* Hero */
+.hero-section{ display:flex; gap:28px; align-items:center; justify-content:space-between; background:var(--card); padding:28px; border-radius:12px; box-shadow:0 2px 8px rgba(9,30,66,0.04); }
+.hero-text h1{ margin:0 0 8px 0; font-size:28px; color:#062142 }
+.subtitle{ margin:0 0 16px 0; color:var(--muted) }
+.btn-group .btn{ margin-right:8px }
+
+/* Buttons */
+.btn{ display:inline-block; padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:600; }
+.primary{ background:var(--brand); color:#fff; }
+.secondary{ background:#eef6fb; color:var(--brand); border:1px solid rgba(0,112,186,0.08) }
+
+/* Forms & cards */
+.form-card, .card, .history-card, .balance-card {
+  background:var(--card);
+  padding:18px;
+  border-radius:10px;
+  box-shadow:0 1px 6px rgba(9,30,66,0.04);
+}
+.form-card { max-width:420px; margin:48px auto; }
+.form-card input{ width:100%; padding:10px; margin:10px 0; border-radius:8px; border:1px solid #e6eef6; }
+.form-card button, .card button { padding:10px 12px; border-radius:8px; border:none; background:var(--brand); color:#fff; cursor:pointer; font-weight:700; }
+
+/* Dashboard layout */
+.dashboard-container{ display:grid; grid-template-columns: 1fr 360px; gap:20px; align-items:start; }
+.balance-card{ grid-column:1 / span 2; display:flex; justify-content:space-between; align-items:center; padding:18px; }
+.balance-amount{ font-size:22px; font-weight:800; color:var(--brand) }
+.actions-container{ display:flex; flex-direction:column; gap:12px; }
+.card input{ width:100%; padding:8px; margin-top:8px; border-radius:6px; border:1px solid #e8f0fb; }
+
+/* History table */
+.history-card table{ width:100%; border-collapse:collapse; margin-top:8px; }
+.history-card th, .history-card td{ text-align:left; padding:10px; border-bottom:1px solid #f1f4f8; font-size:14px; color:#243b56; }
+
+/* Footer */
+.site-footer{ margin-top:28px; padding:18px 0; }
+
+/* Responsive */
+@media (max-width:900px){
+  .dashboard-container{ grid-template-columns: 1fr; }
+  .hero-section{ flex-direction:column; text-align:center; }
+  .hero-image img{ max-width:90%; }
+}

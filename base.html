@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}EasyPay{% endblock %}</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <!-- common flash area -->
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div class="flashes">
+        {% for category, message in messages %}
+          <div class="flash {{ category }}">{{ message }}</div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  <!-- top navigation -->
+  <header class="topbar">
+    <div class="brand"><a href="{{ url_for('index') }}" class="brand-link">EasyPay</a></div>
+<nav class="nav">
+  {% if session.get('email') %}
+    <span class="nav-item">Hi, {{ session.get('email') }}</span>
+    <a class="nav-item" href="{{ url_for('dashboard') }}">Dashboard</a>
+    <a class="nav-item" href="{{ url_for('profile') }}">Profile</a>
+    <a class="nav-item" href="{{ url_for('logout') }}">Logout</a>
+  {% else %}
+    <a class="nav-item" href="{{ url_for('login') }}">Login</a>
+    <a class="nav-item" href="{{ url_for('signup') }}">Sign up</a>
+  {% endif %}
+</nav>
+
+  </header>
+
+  <main class="main-content">
+    {% block content %}{% endblock %}
+  </main>
+
+<footer class="footer" style="text-align: center; padding: 15px 0; color: #aaa; font-size: 14px;">
+  <div>Graphic Era Hill University</div>
+  <div>  EasyPay — Pbl project</div>
+</footer>
+
+
+
+  {% block scripts %}{% endblock %}
+</body>
+</html>

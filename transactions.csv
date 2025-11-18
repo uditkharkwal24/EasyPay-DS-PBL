@@ -1,0 +1,14 @@
+id,email,type,amount,date
+1,uditkharkwal@gmail.com,deposit,1000.00,2025-11-16T12:09:57.498325
+2,uditkharkwal@gmail.com,withdraw,200.00,2025-11-16T12:10:06.453355
+3,uditkharkwal@gmail.com,withdraw,800.00,2025-11-16T12:12:32.488630
+4,uditkharkwal@gmail.com,deposit,200.00,2025-11-16T12:21:30.818385
+5,uditkharkwal@gmail.com,deposit,56.00,2025-11-16T12:28:21.645428
+6,uditkharkwal@gmail.com,withdraw,46.00,2025-11-16T12:28:30.675434
+9,uditkharkwal@gmail.com,transfer_in,700.00,2025-11-16T14:04:16.535834
+10,uditkharkwal@gmail.com,deposit,400.00,2025-11-16T18:04:38.051557
+11,uditkharkwal@gmail.com,withdraw,400.00,2025-11-16T18:04:49.564092
+12,uditkharkwal@gmail.com,deposit,450.00,2025-11-18T14:28:19.384237
+13,uditkharkwal@gmail.com,withdraw,200.00,2025-11-18T14:28:55.973061
+14,uditkharkwal@gmail.com,transfer_out,500.00,2025-11-18T14:30:52.020146
+15,anjali123@gmail.com,transfer_in,500.00,2025-11-18T14:30:52.056225
